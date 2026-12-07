@@ -202,8 +202,3 @@ h1 span { display: block; }
     to { opacity: 1; transform: translateY(0); }
   }
 }
-
-/* Grupos de trabalhos */
-.work-group { margin-top: 2rem; }
-.work-group + .work-group { margin-top: 3rem; }
-.work-group-title { color: var(--ink); font-size: 1.5rem; }
